@@ -1,0 +1,1 @@
+/usr/bin/clang++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/cppdemo.dir/src/main.cpp.o -o cppdemo  -Wl,-rpath,/opt/anaconda3/lib /opt/anaconda3/lib/libfmt.9.1.0.dylib

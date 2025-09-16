@@ -1,0 +1,3 @@
+/Users/kaitohara-lee/Documents/cpptest/build/CMakeFiles/cppdemo.dir
+/Users/kaitohara-lee/Documents/cpptest/build/CMakeFiles/edit_cache.dir
+/Users/kaitohara-lee/Documents/cpptest/build/CMakeFiles/rebuild_cache.dir

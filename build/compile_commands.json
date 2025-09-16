@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/kaitohara-lee/Documents/cpptest/build",
+  "command": "/usr/bin/clang++ -DFMT_SHARED -I/opt/anaconda3/include/eigen3 -isystem /opt/homebrew/include -isystem /opt/anaconda3/include -g -std=gnu++20 -arch arm64 -o CMakeFiles/cppdemo.dir/src/main.cpp.o -c /Users/kaitohara-lee/Documents/cpptest/src/main.cpp",
+  "file": "/Users/kaitohara-lee/Documents/cpptest/src/main.cpp",
+  "output": "CMakeFiles/cppdemo.dir/src/main.cpp.o"
+}
+]
